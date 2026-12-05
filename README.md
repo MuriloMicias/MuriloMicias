@@ -15,7 +15,7 @@ Profissional de tecnologia com atuação na interseção entre **DevOps**, **Obs
 - **DevOps, Infraestrutura & Automação:** Estruturação de ambientes conteinerizados com Docker e Docker Compose, operação em ambientes Linux (WSL), automação de rotinas via CLI/Bash, pipelines CI/CD com GitHub Actions, versionamento semântico e governança de branches.
 - **Confiabilidade, Dados & Observabilidade:** Implementação de métricas de *Reliability, Availability*, monitoramento contínuo, endpoints de *health check*, persistência com PostgreSQL/Redis, testes automatizados (`pytest`) e documentação arquitetural como código (Mermaid).
 - **Controle & Gestão de Mudanças:** Avaliação de impacto técnico, planejamento de implantação, rastreabilidade de releases, mitigação de riscos em produção e governança de alterações em ambientes e documentos críticos.
-- - **Gestão de Projetos Técnicos & Agilidade:** Condução de ciclos de entrega técnica, gestão visual de fluxo com **Kanban**, rastreamento de demandas e sprints no **Jira**, e estruturação de bases de conhecimento e documentação técnica no **Confluence**.
+- **Gestão de Projetos Técnicos & Agilidade:** Condução de ciclos de entrega técnica, gestão visual de fluxo com **Kanban**, rastreamento de demandas e sprints no **Jira**, e estruturação de bases de conhecimento e documentação técnica no **Confluence**.
 
 ### 🎓 Formação Acadêmica
 
