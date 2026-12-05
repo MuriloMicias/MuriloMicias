@@ -34,38 +34,16 @@ Profissional de tecnologia com sólida trajetória em **DevOps, Site Reliability
 
 ## 🎯 Projetos em Destaque
 
-### 🤖 [Radar Cognitivo](https://github.com/MuriloMicias/radar_cognitivo)
-Pipeline automatizado e agente de IA em Python para monitoramento de tópicos, curadoria de conteúdo, corte/renderização de vídeos e geração automatizada de documentação arquitetural.
-
-**Tech Stack**: `Python` · `AI Agents` · `LLM APIs` · `Automation` · `Pytest` · `Mermaid`
-
----
-
-### 🌐 [Phoenix Hub](https://github.com/MuriloMicias/phoenix-hub)
-Hub central de engenharia para organização de projetos, arquitetura de sistemas, artigos técnicos e evolução contínua em DevOps e Inteligência Artificial.
-
-**Tech Stack**: `Python` · `Software Architecture` · `Documentation` · `DevOps`
-
----
-
-### 📊 [RAM Analysis Dashboard](https://github.com/MuriloMicias/ram-analysis-dashboard)
-Dashboard técnico para análise de **Reliability, Availability e Maintainability (RAM)**, focado em métricas de disponibilidade, confiabilidade operacional e visualização de dados.
-
-**Tech Stack**: `Python` · `SRE / Reliability` · `Data Visualization` · `Analytics`
-
----
-
-### 📧 [Automatic Mail Sender](https://github.com/MuriloMicias/automatic-mail-sender-python)
-Sistema de automação de envio de e-mails com suporte a múltiplos provedores SMTP, validação de entrega e execução automatizada.
-
-**Tech Stack**: `Python` · `SMTP` · `Process Automation`
-
----
-
-### 📈 [App Control Analytics](https://github.com/MuriloMicias/app-control-analytics)
-Aplicação de controle e monitoramento analítico com acompanhamento de métricas e indicadores em tempo real.
-
-**Tech Stack**: `Python` · `Monitoring` · `Real-time Analytics`
+* **[tiatester](https://github.com/MuriloMicias/tiatester)** — Plataforma inteligente de Garantia de Qualidade de Software (AI-Powered QA) estruturada em Arquitetura Limpa/Hexagonal (Ports & Adapters). Analisa código-fonte, requisitos e contexto de repositórios com LLMs para identificar riscos, gerar cenários/casos de teste e automatizar relatórios de qualidade.
+  * `Stack:` Python, FastAPI, PostgreSQL, Clean Architecture, LLMs, Mermaid
+* **[radar_cognitivo](https://github.com/MuriloMicias/radar_cognitivo)** — Pipeline automatizado e agente de IA para monitoramento multi-formato de tópicos, curadoria analítica de conteúdo, corte/renderização de vídeos e geração automatizada de documentação arquitetural como código.
+  * `Stack:` Python, Gemini API, Pytest, Automação CLI, Mermaid Docs
+* **[phoenix-hub](https://github.com/MuriloMicias/phoenix-hub)** — Hub central de engenharia focado em arquitetura de sistemas, práticas DevOps, automação de infraestrutura e soluções aplicadas de Inteligência Artificial.
+  * `Stack:` DevOps, Arquitetura de Sistemas, Python, Automação, IA Aplicada
+* **[automatic-mail-sender-python](https://github.com/MuriloMicias/automatic-mail-sender-python)** — Ferramenta em Python para automação de envios e fluxos de comunicação via e-mail com foco em confiabilidade, padronização e integração operacional.
+  * `Stack:` Python, Automação de Processos, Integração SMTP/APIs
+* **[app-control-analytics](https://github.com/MuriloMicias/app-control-analytics)** — Aplicação voltada ao controle operacional, análise de métricas e visibilidade de indicadores para suporte à governança técnica.
+  * `Stack:` Python, Analytics, Monitoramento & Controle
 
 ---
 
