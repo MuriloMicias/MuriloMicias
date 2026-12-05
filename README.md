@@ -1,16 +1,26 @@
 # 👋 Olá, eu sou o Murilo Micias
 
 **Analista DevOps & Engenharia com IA**  
-Especialista em automação de pipelines, conteinerização, confiabilidade de sistemas e arquitetura de agentes e fluxos inteligentes baseados em Inteligência Artificial.
+Especialista em automação de pipelines, conteinerização, processos, configuração e arquitetura de agentes e fluxos inteligentes baseados em Inteligência Artificial.
 
 ---
 
 ## 🚀 Sobre Mim
 
-- 🔧 **DevOps & Infraestrutura:** Conteinerização com Docker, ambientes Linux (WSL), automação de rotinas, pipelines CI/CD, versionamento semântico e governança de código.
-- 🤖 **Engenharia com IA & Agentes:** Desenvolvimento e orquestração de sistemas inteligentes com Python, TypeScript, LangChain/LangGraph e integração com APIs de LLMs (Gemini, OpenRouter).
-- 📊 **Confiabilidade & Observabilidade:** Análise de Reliability, Availability e Maintainability (RAM), monitoramento de serviços, health checks e testes automatizados (`pytest`).
-- ⚙️ **Automação & Backend:** Construção de pipelines de dados, ingestão de eventos, automação de processos e documentação arquitetural automatizada (Mermaid).
+Profissional de tecnologia com atuação na interseção entre **DevOps**, **Observabilidade de Sistemas**, **Engenharia com Inteligência Artificial** e **Automação de Processos** focado em transformar fluxos complexos em arquiteturas automatizadas, observáveis e escaláveis.
+
+### 💼 Experiência & Atuação Técnica
+
+- **Engenharia com IA & Orquestração de Agentes:** Desenvolvimento de pipelines inteligentes e agentes multi-canal em Python e TypeScript utilizando LangChain, LangGraph e integração com APIs de LLMs (Gemini, OpenRouter), com foco em ingestão de eventos, curadoria automatizada e resiliência de respostas.
+- **DevOps, Infraestrutura & Automação:** Estruturação de ambientes conteinerizados com Docker e Docker Compose, operação em ambientes Linux (WSL), automação de rotinas via CLI/Bash, pipelines CI/CD com GitHub Actions, versionamento semântico e governança de branches.
+- **Confiabilidade, Dados & Observabilidade:** Implementação de métricas de *Reliability, Availability*, monitoramento contínuo, endpoints de *health check*, persistência com PostgreSQL/Redis, testes automatizados (`pytest`) e documentação arquitetural como código (Mermaid).
+
+### 🎓 Formação Acadêmica
+
+- **Cursando Pós-graduação em Engenharia de Software em IA Aplicada**
+- **Bacharelado em Engenharia da Computação**
+- **Tecnologia da Informação** — *Ênfase em Internet das Coisas (IoT)*
+- **Tecnologia em Análise e Desenvolvimento de Sistemas**
 
 ---
 
@@ -75,8 +85,9 @@ Aplicação de controle e monitoramento analítico com acompanhamento de métric
 ### Engenharia com IA & Dados
 - Orquestração de Agentes de IA (LangChain / LangGraph)
 - Integração com LLMs e Pipelines de Curadoria
-- Engenharia de Dados & Análise Estatística (RAM / Confiabilidade)
+- Engenharia de Dados & Análise Estatística
 - Testes Automatizados & Documentação como Código
+- Desenvolvimento de Agentes de IA para Automação de Processos
 
 ---
 
@@ -87,8 +98,6 @@ Aplicação de controle e monitoramento analítico com acompanhamento de métric
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MuriloMicias&layout=compact&theme=dark)
 
 ---
-
-## 🔗 Conecte-se Comigo
 
 ## 🔗 Conecte-se Comigo
 
